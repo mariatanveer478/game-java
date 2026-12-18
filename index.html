@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Brain Challenge</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎮 JavaScript Brain Challenge</h1>
+
+    <p>Chapters 21–35 Quiz Game</p>
+
+    <div id="startScreen">
+        <h2>Are You Ready?</h2>
+        <p>Test your JavaScript knowledge!</p>
+        <p>15 Questions | 10 Points Each</p>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="gameScreen" class="hidden">
+
+        <div class="info">
+            <span id="questionNumber"></span>
+            <span id="score">Score: 0</span>
+        </div>
+
+        <h3 id="chapter"></h3>
+
+        <p id="question"></p>
+
+        <div id="options"></div>
+
+        <p id="feedback"></p>
+
+        <button id="nextBtn" class="hidden"
+        onclick="nextQuestion()">Next Question</button>
+
+    </div>
+
+    <div id="resultScreen" class="hidden">
+
+        <h2>🎉 Game Completed!</h2>
+
+        <p id="result"></p>
+
+        <p id="message"></p>
+
+        <button onclick="startGame()">Play Again</button>
+
+    </div>
+
+</div>
+
+</body>
+<script src="app.js"></script>
+</html>
